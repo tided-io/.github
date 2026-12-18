@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="357" viewBox="0 0 860 357" fill="none">
+  <rect x="0.5" y="0.5" width="859" height="356" rx="10" fill="#140e17" stroke="#36253c" stroke-opacity="0.55"/>
+  <g transform="translate(20, 16)">
+    <line x1="0" y1="0.75" x2="820" y2="0.75" stroke="#efe9f2" stroke-opacity="0.55" stroke-width="1.25"/>
+    <rect x="0" y="0" width="184" height="2.5" fill="#f28a4a"/>
+    <line x1="202" y1="16" x2="202" y2="319.0" stroke="#36253c" stroke-width="1"/>
+    <text x="0" y="24.0" fill="#f28a4a" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1">§ 01  OVERVIEW</text>
+    <text x="0" y="50.0" fill="#efe9f2" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="700">Why TIDED</text>
+    <text x="0" y="75.0" fill="#efe9f2" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="700">Exists</text>
+    <text x="0" y="102.0" fill="#a79fae" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Model weights go stale and raw</text>
+    <text x="0" y="118.5" fill="#a79fae" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">web scrapes blow up context</text>
+    <text x="0" y="135.0" fill="#a79fae" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">windows. TIDED replaces both</text>
+    <text x="0" y="151.5" fill="#a79fae" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">with bounded, stamped local truth.</text>
+    <rect x="0.5" y="176.5" width="175" height="62" rx="7" fill="#241226" stroke="#36253c"/>
+    <text x="12" y="194.0" fill="#7fcf8e" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8">OPEN CORE</text>
+    <text x="12" y="210.0" fill="#c3bbc9" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">Apache-2.0 · cgo=0</text>
+    <text x="12" y="224.0" fill="#a79fae" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="9.5">zero runtime deps</text>
+    <text x="226" y="26.0" fill="#efe9f2" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700">Discover the lowest-noise official surface first, then track only real changes.</text>
+    <text x="226" y="52.0" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">TIDED sits between changing public web sources and the coding or research agents on your</text>
+    <text x="226" y="71.0" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">machine. It cracks thin JavaScript shells down to official RSS, sitemaps, and download indexes,</text>
+    <text x="226" y="90.0" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">recovers moved 404 URLs, and serves deterministic bounded slices over stdio MCP.</text>
+    <line x1="226" y1="113.0" x2="820" y2="113.0" stroke="#36253c" stroke-opacity="0.7"/>
+    <circle cx="231.0" cy="133.0" r="3" fill="#f28a4a"/>
+    <text x="244.0" y="137.0" fill="#efe9f2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Composable discovery</text>
+    <text x="414.5" y="137.0" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">— Start from a BYOK search query, portal URL, or 404 link with</text>
+    <text x="414.5" y="154.0" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">atomic probe, surface, relocate, and dig modes.</text>
+    <circle cx="231.0" cy="180.0" r="3" fill="#c084c8"/>
+    <text x="244.0" y="184.0" fill="#efe9f2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Deterministic escalation</text>
+    <text x="414.5" y="184.0" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">— Export null-honest JSONL signals and robots.txt diagnostics</text>
+    <text x="414.5" y="201.0" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">directly into Graphula or your agent's own loop.</text>
+    <circle cx="231.0" cy="227.0" r="3" fill="#e0b24a"/>
+    <text x="244.0" y="231.0" fill="#efe9f2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Stripped-env sandboxing</text>
+    <text x="414.5" y="231.0" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">— Network fetchers and search adapters run in isolated subprocesses</text>
+    <text x="414.5" y="248.0" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">without access to $TIDED_HOME or sibling keys.</text>
+    <circle cx="231.0" cy="274.0" r="3" fill="#7fcf8e"/>
+    <text x="244.0" y="278.0" fill="#efe9f2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Shared agent truth plane</text>
+    <text x="414.5" y="278.0" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">— Keep one declarative tided.toml fresh across Claude Code, Codex,</text>
+    <text x="414.5" y="295.0" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Antigravity, and local open-weight models.</text>
+  </g>
+</svg>

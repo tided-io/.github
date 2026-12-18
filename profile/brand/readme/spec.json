@@ -1,0 +1,282 @@
+{
+  "$schema": "https://raw.githubusercontent.com/grassclaw/markframe/main/spec.schema.json",
+  "extends": "../theme.json",
+  "hero": {
+    "wordmark": "TIDED",
+    "eyebrow": "OPEN-CORE KNOWLEDGE ENGINE  ·  LOCAL DAEMON & MCP",
+    "mark": {
+      "svg_file": "../hammerhead-animated.svg",
+      "preserve_colors": true,
+      "full_bleed": true,
+      "tile_from": "#75446f",
+      "tile_to": "#351333",
+      "tile_border": "#8d5d88"
+    },
+    "headline": [
+      "Discover. Self-heal.",
+      "Keep agents grounded."
+    ],
+    "subtitle": [
+      "Find authoritative feeds & docs behind JS portals, recover 404 moves,",
+      "and serve bounded, stamped reads across every local & cloud agent."
+    ],
+    "alt": "TIDED — Discover. Self-heal. Keep agents grounded.",
+    "chips": [
+      { "label": "Apache-2.0", "accent": "teal" },
+      { "label": "Single Go Binary", "accent": "cyan" },
+      { "label": "Bounded MCP", "accent": "blue" }
+    ],
+    "schematic": {
+      "title": "DISCOVER · HEAL · KEEP",
+      "left": { "title": "DISCOVER", "sub": "probe · dig" },
+      "center": { "title": "KEEPER", "sub1": "fetch-worker", "sub2": "304 · sha256" },
+      "right": { "title": "MCP", "sub": "bounded" },
+      "status": "robots: verified  ·  budget: enforced",
+      "status_accent": "teal",
+      "status_pulse": true
+    }
+  },
+  "nav": [
+    { "label": "tided-io/tided", "url": "https://github.com/tided-io/tided", "accent": "cyan" },
+    { "label": "Quick Start", "url": "https://github.com/tided-io/tided#build-and-quick-start", "accent": "blue" },
+    { "label": "Discovery", "url": "https://github.com/tided-io/tided/blob/main/docs/design/discovery.md", "accent": "violet" },
+    { "label": "Agents & Skills", "url": "https://github.com/tided-io/tided/blob/main/docs/user/local-models-and-agents.md", "accent": "teal" },
+    { "label": "tided.io", "url": "https://tided.io", "accent": "amber" }
+  ],
+  "feature": {
+    "eyebrow": "TIDED ORGANIZATION  ·  APACHE-2.0 OPEN-CORE SUBSTRATE",
+    "cta": "OPEN TIDED REPO ↗",
+    "url": "https://github.com/tided-io/tided",
+    "title": "A local daemon that keeps every agent's grounding current.",
+    "lead": "Peel thin JS portals down to clean feeds, recover broken 404 links, and serve stamped reads.",
+    "lead_emphasis": "Runs completely locally as one static Go binary — zero cloud account, zero metering.",
+    "pillars": [
+      {
+        "label": "01  DISCOVER",
+        "accent": "cyan",
+        "lines": [
+          "BYOK seed search, thin-SPA",
+          "feed probes, 404 relocate,",
+          "and bounded multi-hop dig."
+        ]
+      },
+      {
+        "label": "02  SELF-HEAL",
+        "accent": "amber",
+        "lines": [
+          "Traces redirects, 404 hints,",
+          "and parent meta-refreshes",
+          "without silent mutation."
+        ]
+      },
+      {
+        "label": "03  PROVENANCE",
+        "accent": "blue",
+        "lines": [
+          "Hop-0 conditional 304 GETs",
+          "with sha256, source, and",
+          "fresh_as_of stamps."
+        ]
+      },
+      {
+        "label": "04  MULTI-AGENT",
+        "accent": "teal",
+        "lines": [
+          "One read-only MCP & Skill",
+          "for Claude, Codex, local HF,",
+          "and Graphula policy gates."
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "slug": "tided",
+      "eyebrow": "OPEN-CORE ENGINE",
+      "title": "tided-io/tided",
+      "url": "https://github.com/tided-io/tided",
+      "accent": "cyan",
+      "lines": [
+        "Static Go discovery engine, isolated keeper daemon,",
+        "bounded MCP server, and stateless Graphula gate."
+      ],
+      "footer": "APACHE-2.0  ·  Go · CGO_ENABLED=0"
+    },
+    {
+      "slug": "agents",
+      "eyebrow": "MULTI-AGENT READY",
+      "title": "Agents, Skills & Local HF",
+      "url": "https://github.com/tided-io/tided/blob/main/docs/user/local-models-and-agents.md",
+      "accent": "teal",
+      "lines": [
+        "Portable SKILL.md for Claude Code, Codex, Antigravity,",
+        "and local Hugging Face / Ollama / vLLM endpoints."
+      ],
+      "footer": "SKILL.md  ·  CLI · read-only MCP"
+    },
+    {
+      "slug": "template",
+      "eyebrow": "EXTEND THE CORE",
+      "title": "Discovery & Core Template",
+      "url": "https://github.com/tided-io/tided/blob/main/examples/crawler-core-template/README.md",
+      "accent": "blue",
+      "lines": [
+        "Starter BYOK search adapter, external driver stub,",
+        "Graphula escalation graph, and redirect trace."
+      ],
+      "footer": "SEAMS  ·  search · drivers · gates"
+    },
+    {
+      "slug": "site",
+      "eyebrow": "WEBSITE & BOT NOTICE",
+      "title": "tided.io",
+      "url": "https://tided.io",
+      "accent": "amber",
+      "lines": [
+        "Public landing page and polite crawler identification",
+        "policy published at tided.io and tided.io/bot."
+      ],
+      "footer": "GITHUB PAGES  ·  tided.io · /bot"
+    }
+  ],
+  "blocks": {
+    "overview-prose": {
+      "type": "prose",
+      "variant": "marginalia",
+      "anchor": "about-tided",
+      "index": "§ 01",
+      "eyebrow": "Overview",
+      "title": "Why TIDED Exists",
+      "note": "Model weights go stale and raw web scrapes blow up context windows. TIDED replaces both with bounded, stamped local truth.",
+      "badge": {
+        "label": "Open Core",
+        "value": "Apache-2.0 · cgo=0",
+        "detail": "zero runtime deps",
+        "accent": "teal"
+      },
+      "lead": "Discover the lowest-noise official surface first, then track only real changes.",
+      "body": "TIDED sits between changing public web sources and the coding or research agents on your machine. It cracks thin JavaScript shells down to official RSS, sitemaps, and download indexes, recovers moved 404 URLs, and serves deterministic bounded slices over stdio MCP.",
+      "points": [
+        { "label": "Composable discovery", "text": "Start from a BYOK search query, portal URL, or 404 link with atomic probe, surface, relocate, and dig modes.", "accent": "cyan" },
+        { "label": "Deterministic escalation", "text": "Export null-honest JSONL signals and robots.txt diagnostics directly into Graphula or your agent's own loop.", "accent": "blue" },
+        { "label": "Stripped-env sandboxing", "text": "Network fetchers and search adapters run in isolated subprocesses without access to $TIDED_HOME or sibling keys.", "accent": "amber" },
+        { "label": "Shared agent truth plane", "text": "Keep one declarative tided.toml fresh across Claude Code, Codex, Antigravity, and local open-weight models.", "accent": "teal" }
+      ],
+      "url": "https://github.com/tided-io/tided",
+      "copy_fallback": true
+    },
+    "pipeline-flow": {
+      "type": "diagram",
+      "variant": "schematic",
+      "title": "OPEN DISCOVERY, POLICY & KEEPER PIPELINE",
+      "meta": "4 STAGES · STRIPPED-ENV SANDBOX",
+      "caption": "FIG 1 — START FROM A TOPIC OR URL · ROUTE VIA AGENT OR DETERMINISTIC GRAPHULA POLICY",
+      "nodes": [
+        {
+          "title": "SEARCH",
+          "sub": "BYOK · 0 snippets",
+          "accent": "cyan",
+          "arrow_label": "SEEDS"
+        },
+        {
+          "title": "DISCOVER",
+          "sub1": "probe · surface",
+          "sub2": "relocate · dig",
+          "accent": "blue",
+          "highlight": true,
+          "arrow_label": "JSONL"
+        },
+        {
+          "title": "GATE",
+          "sub": "Graphula or Agent",
+          "accent": "amber",
+          "arrow_label": "TOML"
+        },
+        {
+          "title": "KEEPER + MCP",
+          "sub": "304 · sha256",
+          "accent": "teal"
+        }
+      ],
+      "status": "sandbox: $TIDED_HOME & search keys withheld from workers",
+      "status_accent": "teal"
+    },
+    "sec-repos": {
+      "type": "section",
+      "variant": "monograph",
+      "level": 2,
+      "anchor": "public-repositories",
+      "index": "01",
+      "eyebrow": "PUBLIC SURFACE",
+      "title": "Public Repositories",
+      "meta": "TIDED-IO · APACHE-2.0",
+      "accent": "cyan"
+    },
+    "repos-table": {
+      "type": "table",
+      "variant": "booktabs",
+      "copy_fallback": true,
+      "caption": "TABLE 1 — PUBLIC REPOSITORIES UNDER GITHUB.COM/TIDED-IO",
+      "columns": [
+        { "label": "Repository", "style": "mono" },
+        { "label": "Role", "style": "sans" },
+        { "label": "Highlights", "style": "dim" },
+        { "label": "License", "align": "right", "style": "status" }
+      ],
+      "rows": [
+        [
+          "tided-io/tided",
+          "Open-core discovery, keeper & MCP",
+          "discover, gate, sync, mcp, SKILL.md",
+          { "text": "Apache-2.0", "accent": "teal" }
+        ],
+        [
+          "tided-io/tided.io",
+          "Public site & polite crawler notice",
+          "tided.io landing page & /bot policy",
+          { "text": "Public site", "accent": "blue" }
+        ]
+      ]
+    },
+    "sec-start": {
+      "type": "section",
+      "variant": "monograph",
+      "level": 2,
+      "anchor": "quick-start",
+      "index": "02",
+      "eyebrow": "STATIC GO BINARY · ZERO RUNTIME DEPS",
+      "title": "Quick Start",
+      "meta": "CGO_ENABLED=0",
+      "accent": "blue"
+    },
+    "quickstart-terminal": {
+      "type": "code",
+      "variant": "terminal",
+      "title": "sh · build TIDED, crack a thin JS portal, and recover a 404 move",
+      "status": "EXIT 0 · CGO_ENABLED=0",
+      "status_accent": "teal",
+      "caption": "SESSION 1 — VERIFIED LIVE ON GOVINFO & HOUSE OLRC · EXPAND BELOW TO COPY COMMANDS",
+      "copy_fallback": true,
+      "entries": [
+        { "kind": "cmd", "text": "git clone https://github.com/tided-io/tided.git && cd tided" },
+        { "kind": "cmd", "text": "CGO_ENABLED=0 go build -o ./tided ./cmd/tided", "note": "macOS / Linux / Win" },
+        { "kind": "cmd", "text": "./tided discover -mode surface -emit-toml https://www.govinfo.gov/app/collection/USCODE" },
+        { "kind": "out", "marker": "✓", "accent": "teal", "text": "thin_spa_shell -> https://www.govinfo.gov/rss/uscode.xml (shape = \"feed\", 304)" },
+        { "kind": "cmd", "text": "./tided discover -mode relocate https://uscode.house.gov/download/download.shtml" },
+        { "kind": "out", "marker": "✓", "accent": "amber", "text": "404 recovered -> https://uscode.house.gov/download.html (#1 score 79, 0 mutated)" },
+        { "kind": "cmd", "text": "./tided sync -once && ./tided mcp", "note": "read-only stdio MCP" }
+      ]
+    },
+    "open-posture": {
+      "type": "callout",
+      "variant": "monograph",
+      "kind": "note",
+      "title": "Polite by default, verifiable end-to-end",
+      "lines": "TIDED honors robots.txt, identifies itself with a documented User-Agent pointing to tided.io/bot, uses hop-0 conditional GETs to minimize origin load, and enforces local safety budgets without accounts or telemetry.",
+      "cta": "BOT NOTICE ↗",
+      "url": "https://tided.io/bot"
+    }
+  },
+  "attribution": "footer",
+  "divider": true
+}
