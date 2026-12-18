@@ -38,6 +38,7 @@
   },
   "nav": [
     { "label": "tided-io/tided", "url": "https://github.com/tided-io/tided", "accent": "cyan" },
+    { "label": "Visual Map", "url": "#visual-map", "accent": "coral" },
     { "label": "Quick Start", "url": "https://github.com/tided-io/tided#build-and-quick-start", "accent": "blue" },
     { "label": "Discovery", "url": "https://github.com/tided-io/tided/blob/main/docs/design/discovery.md", "accent": "violet" },
     { "label": "Agents & Skills", "url": "https://github.com/tided-io/tided/blob/main/docs/user/local-models-and-agents.md", "accent": "teal" },
@@ -165,41 +166,16 @@
       "url": "https://github.com/tided-io/tided",
       "copy_fallback": true
     },
-    "pipeline-flow": {
-      "type": "diagram",
-      "variant": "schematic",
-      "title": "OPEN DISCOVERY, POLICY & KEEPER PIPELINE",
-      "meta": "4 STAGES · STRIPPED-ENV SANDBOX",
-      "caption": "FIG 1 — START FROM A TOPIC OR URL · ROUTE VIA AGENT OR DETERMINISTIC GRAPHULA POLICY",
-      "nodes": [
-        {
-          "title": "SEARCH",
-          "sub": "BYOK · 0 snippets",
-          "accent": "cyan",
-          "arrow_label": "SEEDS"
-        },
-        {
-          "title": "DISCOVER",
-          "sub1": "probe · surface",
-          "sub2": "relocate · dig",
-          "accent": "blue",
-          "highlight": true,
-          "arrow_label": "JSONL"
-        },
-        {
-          "title": "GATE",
-          "sub": "Graphula or Agent",
-          "accent": "amber",
-          "arrow_label": "TOML"
-        },
-        {
-          "title": "KEEPER + MCP",
-          "sub": "304 · sha256",
-          "accent": "teal"
-        }
-      ],
-      "status": "sandbox: $TIDED_HOME & search keys withheld from workers",
-      "status_accent": "teal"
+    "sec-visual-map": {
+      "type": "section",
+      "variant": "monograph",
+      "level": 2,
+      "anchor": "visual-map",
+      "index": "01B",
+      "eyebrow": "ANIMATED SPACE-OCEAN FLOW MAP · 4 FLOWS",
+      "title": "Visual Discovery Map",
+      "meta": "LIVE SVG · TIDED.IO/MAP",
+      "accent": "coral"
     },
     "sec-repos": {
       "type": "section",
