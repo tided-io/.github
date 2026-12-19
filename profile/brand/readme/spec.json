@@ -3,7 +3,7 @@
   "extends": "../theme.json",
   "hero": {
     "wordmark": "TIDED",
-    "eyebrow": "OPEN-CORE KNOWLEDGE ENGINE  ·  LOCAL DAEMON & MCP",
+    "eyebrow": "FRESH CONTEXT ENGINE  ·  MODULAR CORE & MCP",
     "mark": {
       "svg_file": "../hammerhead-animated.svg",
       "preserve_colors": true,
@@ -13,23 +13,23 @@
       "tile_border": "#8d5d88"
     },
     "headline": [
-      "Discover. Self-heal.",
-      "Keep agents grounded."
+      "Keep agent context fresh.",
+      "Stop it from breaking."
     ],
     "subtitle": [
-      "Find authoritative feeds & docs behind JS portals, recover 404 moves,",
-      "and serve bounded, stamped reads across every local & cloud agent."
+      "A modular local core (modes, HTML5 lenses, hop-0 304s, bounded MCP)",
+      "with built-in discovery & self-healing when sources move or hide."
     ],
-    "alt": "TIDED — Discover. Self-heal. Keep agents grounded.",
+    "alt": "TIDED — Keep agent context fresh. Stop it from breaking.",
     "chips": [
       { "label": "Apache-2.0", "accent": "teal" },
-      { "label": "Single Go Binary", "accent": "cyan" },
+      { "label": "Modular Core", "accent": "cyan" },
       { "label": "Bounded MCP", "accent": "blue" }
     ],
     "schematic": {
-      "title": "DISCOVER · HEAL · KEEP",
-      "left": { "title": "DISCOVER", "sub": "probe · dig" },
-      "center": { "title": "KEEPER", "sub1": "fetch-worker", "sub2": "304 · sha256" },
+      "title": "CORE · HEAL · MCP",
+      "left": { "title": "MODES", "sub": "lenses · heal" },
+      "center": { "title": "CORE", "sub1": "fetch-worker", "sub2": "304 · sha256" },
       "right": { "title": "MCP", "sub": "bounded" },
       "status": "robots: verified  ·  budget: enforced",
       "status_accent": "teal",
@@ -45,34 +45,16 @@
     { "label": "tided.io", "url": "https://tided.io", "accent": "amber" }
   ],
   "feature": {
-    "eyebrow": "TIDED ORGANIZATION  ·  APACHE-2.0 OPEN-CORE SUBSTRATE",
+    "eyebrow": "TIDED ORGANIZATION  ·  FRESH-CONTEXT MODULAR CORE (APACHE-2.0)",
     "cta": "OPEN TIDED REPO ↗",
     "url": "https://github.com/tided-io/tided",
-    "title": "A local daemon that keeps every agent's grounding current.",
-    "lead": "Peel thin JS portals down to clean feeds, recover broken 404 links, and serve stamped reads.",
+    "title": "Fresh context for your agents — built on a modular core.",
+    "lead": "Modes, HTML5 lenses, hop-0 304s, and built-in discovery that heals broken sources.",
     "lead_emphasis": "Runs completely locally as one static Go binary — zero cloud account, zero metering.",
     "pillars": [
       {
-        "label": "01  DISCOVER",
-        "accent": "cyan",
-        "lines": [
-          "BYOK seed search, thin-SPA",
-          "feed probes, 404 relocate,",
-          "and bounded multi-hop dig."
-        ]
-      },
-      {
-        "label": "02  SELF-HEAL",
-        "accent": "amber",
-        "lines": [
-          "Traces redirects, 404 hints,",
-          "and parent meta-refreshes",
-          "without silent mutation."
-        ]
-      },
-      {
-        "label": "03  PROVENANCE",
-        "accent": "blue",
+        "label": "01  FRESH CONTEXT",
+        "accent": "teal",
         "lines": [
           "Hop-0 conditional 304 GETs",
           "with sha256, source, and",
@@ -80,12 +62,30 @@
         ]
       },
       {
+        "label": "02  MODULAR CORE",
+        "accent": "cyan",
+        "lines": [
+          "Modes, HTML5 lenses,",
+          "pluggable Rust/CDP seams,",
+          "and Graphula gates."
+        ]
+      },
+      {
+        "label": "03  SELF-HEALING",
+        "accent": "amber",
+        "lines": [
+          "Cracks thin JS portals to",
+          "feeds and recovers 404s",
+          "without silent mutation."
+        ]
+      },
+      {
         "label": "04  MULTI-AGENT",
-        "accent": "teal",
+        "accent": "blue",
         "lines": [
           "One read-only MCP & Skill",
-          "for Claude, Codex, local HF,",
-          "and Graphula policy gates."
+          "for Claude, Codex, local",
+          "HF, and Antigravity."
         ]
       }
     ]
@@ -155,13 +155,13 @@
         "detail": "zero runtime deps",
         "accent": "teal"
       },
-      "lead": "Discover the lowest-noise official surface first, then track only real changes.",
-      "body": "TIDED sits between changing public web sources and the coding or research agents on your machine. It cracks thin JavaScript shells down to official RSS, sitemaps, and download indexes, recovers moved 404 URLs, and serves deterministic bounded slices over stdio MCP.",
+      "lead": "Keep your agents' and pipelines' context fresh — and stop it from breaking.",
+      "body": "TIDED sits between changing public web sources and every coding or research agent on your machine. Its modular Go core replaces monolithic scraping with modes, HTML5 lenses, hop-0 304s, and built-in polite discovery that heals moved 404 URLs and thin JS shells.",
       "points": [
-        { "label": "Composable discovery", "text": "Start from a BYOK search query, portal URL, or 404 link with atomic probe, surface, relocate, and dig modes.", "accent": "cyan" },
-        { "label": "Deterministic escalation", "text": "Export null-honest JSONL signals and robots.txt diagnostics directly into Graphula or your agent's own loop.", "accent": "blue" },
-        { "label": "Stripped-env sandboxing", "text": "Network fetchers and search adapters run in isolated subprocesses without access to $TIDED_HOME or sibling keys.", "accent": "amber" },
-        { "label": "Shared agent truth plane", "text": "Keep one declarative tided.toml fresh across Claude Code, Codex, Antigravity, and local open-weight models.", "accent": "teal" }
+        { "label": "Fresh bounded context", "text": "Keep one declarative tided.toml fresh across Claude Code, Codex, Antigravity, and local open-weight models.", "accent": "teal" },
+        { "label": "Modular core, not scraping", "text": "Compose HTML5 lenses, pluggable drivers, stripped-env workers, and deterministic Graphula policy gates.", "accent": "cyan" },
+        { "label": "Stops context from breaking", "text": "Cracks thin JS portals to feeds and recovers 404 moves with probe, surface, relocate, and dig.", "accent": "amber" },
+        { "label": "Read-only MCP plane", "text": "The stdio MCP server reads only bounded stamped slices (sha256, fresh_as_of) with zero crawl authority.", "accent": "blue" }
       ],
       "url": "https://github.com/tided-io/tided",
       "copy_fallback": true

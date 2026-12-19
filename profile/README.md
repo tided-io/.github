@@ -1,6 +1,6 @@
 <!-- markframe:start -->
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/hero.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/hero-light.svg"/><img src="./brand/readme/hero.svg" width="100%" alt="TIDED — Discover. Self-heal. Keep agents grounded."/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/hero.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/hero-light.svg"/><img src="./brand/readme/hero.svg" width="100%" alt="TIDED — Keep agent context fresh. Stop it from breaking."/></picture>
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://github.com/tided-io/tided">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/feature.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/feature-light.svg"/><img src="./brand/readme/feature.svg" width="100%" alt="A local daemon that keeps every agent's grounding current."/></picture>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/feature.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/feature-light.svg"/><img src="./brand/readme/feature.svg" width="100%" alt="Fresh context for your agents — built on a modular core."/></picture>
   </a>
 </p>
 
@@ -33,7 +33,7 @@
 <a id="about-tided"></a>
 <p align="center">
   <a href="https://github.com/tided-io/tided">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/prose-overview-prose.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/prose-overview-prose-light.svg"/><img src="./brand/readme/prose-overview-prose.svg" width="100%" alt="Why TIDED Exists -- Discover the lowest-noise official surface first, then track only real changes."/></picture>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/prose-overview-prose.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/prose-overview-prose-light.svg"/><img src="./brand/readme/prose-overview-prose.svg" width="100%" alt="Why TIDED Exists -- Keep your agents' and pipelines' context fresh — and stop it from breaking."/></picture>
   </a>
 </p>
 
@@ -44,16 +44,16 @@
 
 <sub>**OVERVIEW**</sub>
 
-**Discover the lowest-noise official surface first, then track only real changes.**
+**Keep your agents' and pipelines' context fresh — and stop it from breaking.**
 
-TIDED sits between changing public web sources and the coding or research agents on your machine. It cracks thin JavaScript shells down to official RSS, sitemaps, and download indexes, recovers moved 404 URLs, and serves deterministic bounded slices over stdio MCP.
+TIDED sits between changing public web sources and every coding or research agent on your machine. Its modular Go core replaces monolithic scraping with modes, HTML5 lenses, hop-0 304s, and built-in polite discovery that heals moved 404 URLs and thin JS shells.
 
 Model weights go stale and raw web scrapes blow up context windows. TIDED replaces both with bounded, stamped local truth.
 
-- **Composable discovery** — Start from a BYOK search query, portal URL, or 404 link with atomic probe, surface, relocate, and dig modes.
-- **Deterministic escalation** — Export null-honest JSONL signals and robots.txt diagnostics directly into Graphula or your agent's own loop.
-- **Stripped-env sandboxing** — Network fetchers and search adapters run in isolated subprocesses without access to $TIDED_HOME or sibling keys.
-- **Shared agent truth plane** — Keep one declarative tided.toml fresh across Claude Code, Codex, Antigravity, and local open-weight models.
+- **Fresh bounded context** — Keep one declarative tided.toml fresh across Claude Code, Codex, Antigravity, and local open-weight models.
+- **Modular core, not scraping** — Compose HTML5 lenses, pluggable drivers, stripped-env workers, and deterministic Graphula policy gates.
+- **Stops context from breaking** — Cracks thin JS portals to feeds and recovers 404 moves with probe, surface, relocate, and dig.
+- **Read-only MCP plane** — The stdio MCP server reads only bounded stamped slices (sha256, fresh_as_of) with zero crawl authority.
 
 </details>
 <!-- markframe:block:overview-prose:end -->
