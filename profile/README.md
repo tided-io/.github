@@ -4,29 +4,27 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/tided-io/tided"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/nav-tided-io-tided.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/nav-tided-io-tided-light.svg"/><img src="./brand/readme/nav-tided-io-tided.svg" alt="tided-io/tided"/></picture></a>&nbsp;
-  <a href="#visual-map"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/nav-visual-map.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/nav-visual-map-light.svg"/><img src="./brand/readme/nav-visual-map.svg" alt="Visual Map"/></picture></a>&nbsp;
-  <a href="https://github.com/tided-io/tided#build-and-quick-start"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/nav-quick-start.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/nav-quick-start-light.svg"/><img src="./brand/readme/nav-quick-start.svg" alt="Quick Start"/></picture></a>&nbsp;
-  <a href="https://github.com/tided-io/tided/blob/main/docs/design/discovery.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/nav-discovery.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/nav-discovery-light.svg"/><img src="./brand/readme/nav-discovery.svg" alt="Discovery"/></picture></a>&nbsp;
-  <a href="https://github.com/tided-io/tided/blob/main/docs/user/local-models-and-agents.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/nav-agents-skills.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/nav-agents-skills-light.svg"/><img src="./brand/readme/nav-agents-skills.svg" alt="Agents &amp; Skills"/></picture></a>&nbsp;
-  <a href="https://tided.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/nav-tided-io.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/nav-tided-io-light.svg"/><img src="./brand/readme/nav-tided-io.svg" alt="tided.io"/></picture></a>
+  <a href="https://github.com/tided-io/tided"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/nav-tided.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/nav-tided-light.svg"/><img src="./brand/readme/nav-tided.svg" alt="tided"/></picture></a>&nbsp;
+  <a href="https://github.com/tided-io/tided-plugins"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/nav-tided-plugins.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/nav-tided-plugins-light.svg"/><img src="./brand/readme/nav-tided-plugins.svg" alt="tided-plugins"/></picture></a>&nbsp;
+  <a href="https://github.com/tided-io/tided-spec"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/nav-tided-spec.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/nav-tided-spec-light.svg"/><img src="./brand/readme/nav-tided-spec.svg" alt="tided-spec"/></picture></a>&nbsp;
+  <a href="#ecosystem-architecture"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/nav-ecosystem.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/nav-ecosystem-light.svg"/><img src="./brand/readme/nav-ecosystem.svg" alt="Ecosystem"/></picture></a>&nbsp;
+  <a href="#quick-start"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/nav-quick-start.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/nav-quick-start-light.svg"/><img src="./brand/readme/nav-quick-start.svg" alt="Quick Start"/></picture></a>&nbsp;
+  <a href="https://tided.io/open-source/"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/nav-tided-io.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/nav-tided-io-light.svg"/><img src="./brand/readme/nav-tided-io.svg" alt="tided.io"/></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/tided-io/tided">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/feature.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/feature-light.svg"/><img src="./brand/readme/feature.svg" width="100%" alt="Fresh context for your agents — built on a modular core."/></picture>
+  <a href="https://tided.io/open-source/#visual-map">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/feature.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/feature-light.svg"/><img src="./brand/readme/feature.svg" width="100%" alt="Fresh context on your machine. Modular open core underneath."/></picture>
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/tided-io/tided"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/card-tided.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/card-tided-light.svg"/><img src="./brand/readme/card-tided.svg" width="48.8%" alt="tided-io/tided"/></picture></a>&nbsp;
-  <a href="https://github.com/tided-io/tided/blob/main/docs/user/local-models-and-agents.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/card-agents.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/card-agents-light.svg"/><img src="./brand/readme/card-agents.svg" width="48.8%" alt="Agents, Skills &amp; Local HF"/></picture></a>
+  <a href="https://github.com/tided-io/tided-plugins"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/card-plugins.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/card-plugins-light.svg"/><img src="./brand/readme/card-plugins.svg" width="48.8%" alt="tided-io/tided-plugins"/></picture></a>
   <br/>
-  <a href="https://github.com/tided-io/tided/blob/main/examples/crawler-core-template/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/card-template.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/card-template-light.svg"/><img src="./brand/readme/card-template.svg" width="48.8%" alt="Discovery &amp; Core Template"/></picture></a>&nbsp;
-  <a href="https://tided.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/card-site.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/card-site-light.svg"/><img src="./brand/readme/card-site.svg" width="48.8%" alt="tided.io"/></picture></a>
+  <a href="https://github.com/tided-io/tided-spec"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/card-spec.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/card-spec-light.svg"/><img src="./brand/readme/card-spec.svg" width="48.8%" alt="tided-io/tided-spec"/></picture></a>&nbsp;
+  <a href="https://tided.io/open-source/"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/card-site.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/card-site-light.svg"/><img src="./brand/readme/card-site.svg" width="48.8%" alt="tided.io/open-source"/></picture></a>
 </p>
-
----
 <!-- markframe:end -->
 
 <!-- markframe:block:overview-prose:start -->
@@ -46,77 +44,45 @@
 
 **Keep your agents' and pipelines' context fresh — and stop it from breaking.**
 
-TIDED sits between changing public web sources and every coding or research agent on your machine. Its modular Go core replaces monolithic scraping with modes, HTML5 lenses, hop-0 304s, and built-in polite discovery that heals moved 404 URLs and thin JS shells.
+TIDED sits between changing public web sources and every coding or research agent on your machine. Its modular Go core pairs with isolated plugins and open JSON Schemas to keep context current without monolithic scraping.
 
 Model weights go stale and raw web scrapes blow up context windows. TIDED replaces both with bounded, stamped local truth.
 
 - **Fresh bounded context** — Keep one declarative tided.toml fresh across Claude Code, Codex, Antigravity, and local open-weight models.
-- **Modular core, not scraping** — Compose HTML5 lenses, pluggable drivers, stripped-env workers, and deterministic Graphula policy gates.
-- **Stops context from breaking** — Cracks thin JS portals to feeds and recovers 404 moves with probe, surface, relocate, and dig.
-- **Read-only MCP plane** — The stdio MCP server reads only bounded stamped slices (sha256, fresh_as_of) with zero crawl authority.
+- **Modular core + plugins** — Compose HTML5 lenses, built-in & subprocess readers, pluggable drivers, and deterministic Graphula gates.
+- **Stops context from breaking** — Parses gzipped, Google News & CMS sitemaps and heals 404 moves with probe, surface, relocate, and dig.
+- **Read-only 3-layer MCP** — Zero compile-time network authority, nonce framing, and exposure=structured raw-prose withholding.
 
 </details>
 <!-- markframe:block:overview-prose:end -->
 
-<!-- markframe:block:sec-visual-map:start -->
-<a id="visual-map"></a>
+<!-- markframe:block:sec-ecosystem:start -->
+<a id="ecosystem-architecture"></a>
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/section-sec-visual-map.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/section-sec-visual-map-light.svg"/><img src="./brand/readme/section-sec-visual-map.svg" width="100%" alt="01B -- Visual Discovery Map"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/section-sec-ecosystem.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/section-sec-ecosystem-light.svg"/><img src="./brand/readme/section-sec-ecosystem.svg" width="100%" alt="01B -- Open-Source Ecosystem Architecture"/></picture>
 </p>
-<!-- markframe:block:sec-visual-map:end -->
+<!-- markframe:block:sec-ecosystem:end -->
 
-<details open>
-<summary><strong>Flow 1 · Topic → Feed</strong> — BYOK seed search → <code>discover-worker</code> → Surface Radar → Lenses → <code>tided.toml</code> &amp; MCP</summary>
-
+<!-- markframe:block:ecosystem-layers:start -->
 <p align="center">
-  <a href="https://tided.io/map">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/map/flow-topic.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/map/flow-topic-light.svg"/><img src="./brand/map/flow-topic.svg" width="100%" alt="TIDED Discovery Engine — Topic to Feed animated Space-Ocean flow map"/></picture>
-  </a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/diagram-ecosystem-layers.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/diagram-ecosystem-layers-light.svg"/><img src="./brand/readme/diagram-ecosystem-layers.svg" width="100%" alt="TIDED OPEN-SOURCE STACK (REPOS · CORE + PLUGINS · PEERS) -- OPEN SCHEMAS / CORE ENGINE / ISOLATED PLUGINS / PEERS &amp; AGENTS"/></picture>
 </p>
+<!-- markframe:block:ecosystem-layers:end -->
 
-</details>
-
-<details>
-<summary><strong>Flow 2 · Crack Thin SPA</strong> — Direct JS portal URL → <code>discover-worker</code> (+ optional Rust CDP seam) → Surface Radar → MCP</summary>
-
+<!-- markframe:block:workflow-flow:start -->
 <p align="center">
-  <a href="https://tided.io/map">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/map/flow-spa.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/map/flow-spa-light.svg"/><img src="./brand/map/flow-spa.svg" width="100%" alt="TIDED Discovery Engine — Crack Thin SPA animated Space-Ocean flow map"/></picture>
-  </a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/diagram-workflow-flow.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/diagram-workflow-flow-light.svg"/><img src="./brand/readme/diagram-workflow-flow.svg" width="100%" alt="END-TO-END OPEN-CORE WORKFLOW -- DISCOVER → SYNC 304 → READERS → READ MCP"/></picture>
 </p>
-
-</details>
-
-<details>
-<summary><strong>Flow 3 · Recover 404</strong> — Broken <code>.shtml</code> link → <code>discover-worker</code> → 404 Relocation (Score 79 #1) → <code>tided.toml</code></summary>
+<!-- markframe:block:workflow-flow:end -->
 
 <p align="center">
-  <a href="https://tided.io/map">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/map/flow-relocate.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/map/flow-relocate-light.svg"/><img src="./brand/map/flow-relocate.svg" width="100%" alt="TIDED Discovery Engine — Recover 404 animated Space-Ocean flow map"/></picture>
-  </a>
-</p>
-
-</details>
-
-<details>
-<summary><strong>Flow 4 · Bounded Dig</strong> — Portal URL → <code>discover-worker</code> (+ optional browser seam) → Bounded Deep Dig (245 ZIP/PDF leads) → MCP</summary>
-
-<p align="center">
-  <a href="https://tided.io/map">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/map/flow-dig.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/map/flow-dig-light.svg"/><img src="./brand/map/flow-dig.svg" width="100%" alt="TIDED Discovery Engine — Bounded Dig animated Space-Ocean flow map"/></picture>
-  </a>
-</p>
-
-</details>
-
-<p align="center">
-  <sub>Expand any flow tab above for its live animated SVG, or <a href="https://tided.io/map"><strong>open the full draggable interactive canvas at tided.io/map ↗</strong></a></sub>
+  <sub>Explore the full interactive 3-lens architecture canvas directly at <a href="https://tided.io/open-source/#visual-map"><strong>tided.io/open-source</strong></a>.</sub>
 </p>
 
 <!-- markframe:block:sec-repos:start -->
 <a id="public-repositories"></a>
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/section-sec-repos.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/section-sec-repos-light.svg"/><img src="./brand/readme/section-sec-repos.svg" width="100%" alt="01 -- Public Repositories"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/section-sec-repos.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/section-sec-repos-light.svg"/><img src="./brand/readme/section-sec-repos.svg" width="100%" alt="02 -- Public Repositories"/></picture>
 </p>
 <!-- markframe:block:sec-repos:end -->
 
@@ -128,23 +94,28 @@ Model weights go stale and raw web scrapes blow up context windows. TIDED replac
 <details>
 <summary>Copy as Markdown</summary>
 
-| Repository | Role | Highlights | License |
+| Repository | Role | Key Deliverables | License |
 | :--- | :--- | :--- | ---: |
-| `tided-io/tided` | Open-core discovery, keeper & MCP | `discover, gate, sync, mcp, SKILL.md` | Apache-2.0 |
-| `tided-io/tided.io` | Public site & polite crawler notice | `tided.io landing page & /bot policy` | Public site |
+| `tided-io/tided` | Core keeper, discovery & MCP | `sync, discover, gate, mcp` | Apache-2.0 |
+| `tided-io/tided-plugins` | Isolated readers, drivers & search | `tided-reader-pdf, seams` | Apache-2.0 |
+| `tided-io/tided-spec` | Canonical JSON wire contracts | `6 schemas, 8 fixtures` | Apache-2.0 |
+| `tided-io/tided.io` | Public site & crawler notice | `tided.io, /open-source, /bot` | Public site |
+| `tided-io/.github` | Org profile & public index | `Markframe org README` | Public org |
 
 <sub>TABLE 1 — PUBLIC REPOSITORIES UNDER GITHUB.COM/TIDED-IO</sub>
 
 </details>
 <!-- markframe:block:repos-table:end -->
 
-- **[tided-io/tided](https://github.com/tided-io/tided)** — Open-core discovery engine, isolated keeper daemon, read-only stdio MCP server, portable multi-agent `SKILL.md`, and stateless Graphula policy gate (Apache-2.0).
-- **[tided-io/tided.io](https://github.com/tided-io/tided.io)** — Public landing site at [tided.io](https://tided.io) and polite crawler identification notice at [tided.io/bot](https://tided.io/bot).
+- **[tided-io/tided](https://github.com/tided-io/tided)** — Open-core keeper, polite discovery & CMS sitemaps, 63-bit freshness engine, file-agnostic `Reader` interface, and compile-time read-only stdio MCP server (`Apache-2.0`).
+- **[tided-io/tided-plugins](https://github.com/tided-io/tided-plugins)** — Crash-isolated subprocess plugins (`tided-reader-pdf`, external `tided-driver-<slug>`, and BYOK `tided-search-<slug>`) (`Apache-2.0`).
+- **[tided-io/tided-spec](https://github.com/tided-io/tided-spec)** — Canonical Draft 2020-12 JSON Schemas and golden fixtures governing Core, Plugins, and Graphula policy rows (`Apache-2.0`).
+- **[tided-io/tided.io](https://github.com/tided-io/tided.io)** — Public showcase at [tided.io](https://tided.io), interactive Open Source architecture at [tided.io/open-source](https://tided.io/open-source/), and crawler notice at [tided.io/bot](https://tided.io/bot).
 
 <!-- markframe:block:sec-start:start -->
 <a id="quick-start"></a>
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/section-sec-start.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/section-sec-start-light.svg"/><img src="./brand/readme/section-sec-start.svg" width="100%" alt="02 -- Quick Start"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/section-sec-start.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/section-sec-start-light.svg"/><img src="./brand/readme/section-sec-start.svg" width="100%" alt="03 -- Quick Start"/></picture>
 </p>
 <!-- markframe:block:sec-start:end -->
 

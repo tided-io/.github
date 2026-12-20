@@ -11,30 +11,26 @@
     <text x="0" y="118.5" fill="#a79fae" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">web scrapes blow up context</text>
     <text x="0" y="135.0" fill="#a79fae" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">windows. TIDED replaces both</text>
     <text x="0" y="151.5" fill="#a79fae" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">with bounded, stamped local truth.</text>
-    <rect x="0.5" y="176.5" width="175" height="62" rx="7" fill="#241226" stroke="#36253c"/>
-    <text x="12" y="194.0" fill="#7fcf8e" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8">OPEN CORE</text>
-    <text x="12" y="210.0" fill="#c3bbc9" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">Apache-2.0 · cgo=0</text>
-    <text x="12" y="224.0" fill="#a79fae" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="9.5">zero runtime deps</text>
     <text x="226" y="26.0" fill="#efe9f2" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700">Keep your agents' and pipelines' context fresh — and stop it from breaking.</text>
     <text x="226" y="52.0" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">TIDED sits between changing public web sources and every coding or research agent on your</text>
-    <text x="226" y="71.0" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">machine. Its modular Go core replaces monolithic scraping with modes, HTML5 lenses, hop-0</text>
-    <text x="226" y="90.0" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">304s, and built-in polite discovery that heals moved 404 URLs and thin JS shells.</text>
+    <text x="226" y="71.0" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">machine. Its modular Go core pairs with isolated plugins and open JSON Schemas to keep context</text>
+    <text x="226" y="90.0" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">current without monolithic scraping.</text>
     <line x1="226" y1="113.0" x2="820" y2="113.0" stroke="#36253c" stroke-opacity="0.7"/>
     <circle cx="231.0" cy="133.0" r="3" fill="#7fcf8e"/>
     <text x="244.0" y="137.0" fill="#efe9f2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Fresh bounded context</text>
     <text x="434.4" y="137.0" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">— Keep one declarative tided.toml fresh across Claude Code,</text>
     <text x="434.4" y="154.0" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Codex, Antigravity, and local open-weight models.</text>
     <circle cx="231.0" cy="180.0" r="3" fill="#f28a4a"/>
-    <text x="244.0" y="184.0" fill="#efe9f2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Modular core, not scraping</text>
-    <text x="434.4" y="184.0" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">— Compose HTML5 lenses, pluggable drivers, stripped-env</text>
-    <text x="434.4" y="201.0" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">workers, and deterministic Graphula policy gates.</text>
+    <text x="244.0" y="184.0" fill="#efe9f2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Modular core + plugins</text>
+    <text x="434.4" y="184.0" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">— Compose HTML5 lenses, built-in &amp; subprocess readers,</text>
+    <text x="434.4" y="201.0" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">pluggable drivers, and deterministic Graphula gates.</text>
     <circle cx="231.0" cy="227.0" r="3" fill="#e0b24a"/>
     <text x="244.0" y="231.0" fill="#efe9f2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Stops context from breaking</text>
-    <text x="434.4" y="231.0" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">— Cracks thin JS portals to feeds and recovers 404 moves with</text>
-    <text x="434.4" y="248.0" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">probe, surface, relocate, and dig.</text>
+    <text x="434.4" y="231.0" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">— Parses gzipped, Google News &amp; CMS sitemaps and heals 404</text>
+    <text x="434.4" y="248.0" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">moves with probe, surface, relocate, and dig.</text>
     <circle cx="231.0" cy="274.0" r="3" fill="#c084c8"/>
-    <text x="244.0" y="278.0" fill="#efe9f2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Read-only MCP plane</text>
-    <text x="434.4" y="278.0" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">— The stdio MCP server reads only bounded stamped slices</text>
-    <text x="434.4" y="295.0" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">(sha256, fresh_as_of) with zero crawl authority.</text>
+    <text x="244.0" y="278.0" fill="#efe9f2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Read-only 3-layer MCP</text>
+    <text x="434.4" y="278.0" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">— Zero compile-time network authority, nonce framing, and</text>
+    <text x="434.4" y="295.0" fill="#c3bbc9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">exposure=structured raw-prose withholding.</text>
   </g>
 </svg>

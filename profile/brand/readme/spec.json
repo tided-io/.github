@@ -1,9 +1,10 @@
 {
   "$schema": "https://raw.githubusercontent.com/grassclaw/markframe/main/spec.schema.json",
   "extends": "../theme.json",
+  "attribution": "footer",
   "hero": {
     "wordmark": "TIDED",
-    "eyebrow": "FRESH CONTEXT ENGINE  ·  MODULAR CORE & MCP",
+    "eyebrow": "FRESH CONTEXT ENGINE · MODULAR CORE · PLUGINS · SPEC",
     "mark": {
       "svg_file": "../hammerhead-animated.svg",
       "preserve_colors": true,
@@ -17,75 +18,75 @@
       "Stop it from breaking."
     ],
     "subtitle": [
-      "A modular local core (modes, HTML5 lenses, hop-0 304s, bounded MCP)",
-      "with built-in discovery & self-healing when sources move or hide."
+      "A modular Apache-2.0 local core (modes, HTML5 lenses, readers, 63-bit",
+      "freshness, read-only MCP) with isolated plugins and open wire schemas."
     ],
     "alt": "TIDED — Keep agent context fresh. Stop it from breaking.",
     "chips": [
       { "label": "Apache-2.0", "accent": "teal" },
-      { "label": "Modular Core", "accent": "cyan" },
-      { "label": "Bounded MCP", "accent": "blue" }
+      { "label": "5 Public Repos", "accent": "cyan" },
+      { "label": "Read-Only MCP", "accent": "blue" }
     ],
     "schematic": {
-      "title": "CORE · HEAL · MCP",
-      "left": { "title": "MODES", "sub": "lenses · heal" },
-      "center": { "title": "CORE", "sub1": "fetch-worker", "sub2": "304 · sha256" },
-      "right": { "title": "MCP", "sub": "bounded" },
+      "title": "SPEC · CORE · PLUGINS",
+      "left": { "title": "SPEC", "sub": "6 schemas" },
+      "center": { "title": "CORE", "sub1": "fetch · heal", "sub2": "304 · sha256" },
+      "right": { "title": "PLUGINS", "sub": "pdf · cdp" },
       "status": "robots: verified  ·  budget: enforced",
       "status_accent": "teal",
       "status_pulse": true
     }
   },
   "nav": [
-    { "label": "tided-io/tided", "url": "https://github.com/tided-io/tided", "accent": "cyan" },
-    { "label": "Visual Map", "url": "#visual-map", "accent": "coral" },
-    { "label": "Quick Start", "url": "https://github.com/tided-io/tided#build-and-quick-start", "accent": "blue" },
-    { "label": "Discovery", "url": "https://github.com/tided-io/tided/blob/main/docs/design/discovery.md", "accent": "violet" },
-    { "label": "Agents & Skills", "url": "https://github.com/tided-io/tided/blob/main/docs/user/local-models-and-agents.md", "accent": "teal" },
-    { "label": "tided.io", "url": "https://tided.io", "accent": "amber" }
+    { "label": "tided", "url": "https://github.com/tided-io/tided", "accent": "cyan" },
+    { "label": "tided-plugins", "url": "https://github.com/tided-io/tided-plugins", "accent": "teal" },
+    { "label": "tided-spec", "url": "https://github.com/tided-io/tided-spec", "accent": "blue" },
+    { "label": "Ecosystem", "url": "#ecosystem-architecture", "accent": "coral" },
+    { "label": "Quick Start", "url": "#quick-start", "accent": "amber" },
+    { "label": "tided.io", "url": "https://tided.io/open-source/", "accent": "violet" }
   ],
   "feature": {
-    "eyebrow": "TIDED ORGANIZATION  ·  FRESH-CONTEXT MODULAR CORE (APACHE-2.0)",
-    "cta": "OPEN TIDED REPO ↗",
-    "url": "https://github.com/tided-io/tided",
-    "title": "Fresh context for your agents — built on a modular core.",
-    "lead": "Modes, HTML5 lenses, hop-0 304s, and built-in discovery that heals broken sources.",
-    "lead_emphasis": "Runs completely locally as one static Go binary — zero cloud account, zero metering.",
+    "eyebrow": "OPEN-SOURCE ECOSYSTEM · CORE + PLUGINS + SPEC · APACHE-2.0",
+    "cta": "INTERACTIVE ARCHITECTURE ↗",
+    "url": "https://tided.io/open-source/#visual-map",
+    "title": "Fresh context on your machine. Modular open core underneath.",
+    "lead": "Single static Go binary paired with crash-isolated plugins and Draft 2020-12 wire schemas.",
+    "lead_emphasis": "Zero cloud accounts, zero capability gates, and compile-time read-only MCP.",
     "pillars": [
       {
-        "label": "01  FRESH CONTEXT",
-        "accent": "teal",
-        "lines": [
-          "Hop-0 conditional 304 GETs",
-          "with sha256, source, and",
-          "fresh_as_of stamps."
-        ]
-      },
-      {
-        "label": "02  MODULAR CORE",
+        "label": "01  CORE ENGINE",
         "accent": "cyan",
         "lines": [
-          "Modes, HTML5 lenses,",
-          "pluggable Rust/CDP seams,",
-          "and Graphula gates."
+          "Hop-0 304 sync, HTML5",
+          "lenses, 63-bit freshness,",
+          "and 3-layer read-only MCP."
         ]
       },
       {
-        "label": "03  SELF-HEALING",
+        "label": "02  PLUGINS",
+        "accent": "teal",
+        "lines": [
+          "Out-of-process pure-Go",
+          "PDF reader, CDP drivers,",
+          "and BYOK search seams."
+        ]
+      },
+      {
+        "label": "03  DISCOVERY",
         "accent": "amber",
         "lines": [
-          "Cracks thin JS portals to",
-          "feeds and recovers 404s",
-          "without silent mutation."
+          "Multi-URL probe, .xml.gz,",
+          "Google News & CMS maps,",
+          "plus 404 self-healing."
         ]
       },
       {
-        "label": "04  MULTI-AGENT",
+        "label": "04  OPEN SPEC",
         "accent": "blue",
         "lines": [
-          "One read-only MCP & Skill",
-          "for Claude, Codex, local",
-          "HF, and Antigravity."
+          "6 JSON Schemas & golden",
+          "fixtures powering core,",
+          "plugins & Graphula gates."
         ]
       }
     ]
@@ -93,51 +94,51 @@
   "cards": [
     {
       "slug": "tided",
-      "eyebrow": "OPEN-CORE ENGINE",
+      "eyebrow": "CORE ENGINE · APACHE-2.0",
       "title": "tided-io/tided",
       "url": "https://github.com/tided-io/tided",
       "accent": "cyan",
       "lines": [
-        "Static Go discovery engine, isolated keeper daemon,",
-        "bounded MCP server, and stateless Graphula gate."
+        "Single static Go binary: core substrate, readers,",
+        "freshness bitmask, discovery, and read-only MCP."
       ],
-      "footer": "APACHE-2.0  ·  Go · CGO_ENABLED=0"
+      "footer": "CORE  ·  CGO_ENABLED=0 · CLI · Daemon · MCP"
     },
     {
-      "slug": "agents",
-      "eyebrow": "MULTI-AGENT READY",
-      "title": "Agents, Skills & Local HF",
-      "url": "https://github.com/tided-io/tided/blob/main/docs/user/local-models-and-agents.md",
+      "slug": "plugins",
+      "eyebrow": "ISOLATED EXTENSIONS · APACHE-2.0",
+      "title": "tided-io/tided-plugins",
+      "url": "https://github.com/tided-io/tided-plugins",
       "accent": "teal",
       "lines": [
-        "Portable SKILL.md for Claude Code, Codex, Antigravity,",
-        "and local Hugging Face / Ollama / vLLM endpoints."
+        "Subprocess readers (tided-reader-pdf), external",
+        "browser drivers, and BYOK seed-search adapters."
       ],
-      "footer": "SKILL.md  ·  CLI · read-only MCP"
+      "footer": "PLUGINS  ·  stripped env · tided.reader/v1"
     },
     {
-      "slug": "template",
-      "eyebrow": "EXTEND THE CORE",
-      "title": "Discovery & Core Template",
-      "url": "https://github.com/tided-io/tided/blob/main/examples/crawler-core-template/README.md",
+      "slug": "spec",
+      "eyebrow": "WIRE CONTRACTS · APACHE-2.0",
+      "title": "tided-io/tided-spec",
+      "url": "https://github.com/tided-io/tided-spec",
       "accent": "blue",
       "lines": [
-        "Starter BYOK search adapter, external driver stub,",
-        "Graphula escalation graph, and redirect trace."
+        "Draft 2020-12 JSON Schemas & 8 golden fixtures",
+        "for reader, freshness, envelope, and tided.toml."
       ],
-      "footer": "SEAMS  ·  search · drivers · gates"
+      "footer": "CONTRACTS  ·  6 schemas · zero-dep validator"
     },
     {
       "slug": "site",
-      "eyebrow": "WEBSITE & BOT NOTICE",
-      "title": "tided.io",
-      "url": "https://tided.io",
+      "eyebrow": "PUBLIC SITE & INTERACTIVE MAP",
+      "title": "tided.io/open-source",
+      "url": "https://tided.io/open-source/",
       "accent": "amber",
       "lines": [
-        "Public landing page and polite crawler identification",
-        "policy published at tided.io and tided.io/bot."
+        "Interactive 3-lens architecture canvas, tier",
+        "comparison (/compare), and /bot crawler notice."
       ],
-      "footer": "GITHUB PAGES  ·  tided.io · /bot"
+      "footer": "SITE  ·  tided.io · /open-source · /bot"
     }
   ],
   "blocks": {
@@ -146,72 +147,110 @@
       "variant": "marginalia",
       "anchor": "about-tided",
       "index": "§ 01",
-      "eyebrow": "Overview",
+      "eyebrow": "OVERVIEW",
       "title": "Why TIDED Exists",
       "note": "Model weights go stale and raw web scrapes blow up context windows. TIDED replaces both with bounded, stamped local truth.",
-      "badge": {
-        "label": "Open Core",
-        "value": "Apache-2.0 · cgo=0",
-        "detail": "zero runtime deps",
-        "accent": "teal"
-      },
       "lead": "Keep your agents' and pipelines' context fresh — and stop it from breaking.",
-      "body": "TIDED sits between changing public web sources and every coding or research agent on your machine. Its modular Go core replaces monolithic scraping with modes, HTML5 lenses, hop-0 304s, and built-in polite discovery that heals moved 404 URLs and thin JS shells.",
+      "body": "TIDED sits between changing public web sources and every coding or research agent on your machine. Its modular Go core pairs with isolated plugins and open JSON Schemas to keep context current without monolithic scraping.",
       "points": [
         { "label": "Fresh bounded context", "text": "Keep one declarative tided.toml fresh across Claude Code, Codex, Antigravity, and local open-weight models.", "accent": "teal" },
-        { "label": "Modular core, not scraping", "text": "Compose HTML5 lenses, pluggable drivers, stripped-env workers, and deterministic Graphula policy gates.", "accent": "cyan" },
-        { "label": "Stops context from breaking", "text": "Cracks thin JS portals to feeds and recovers 404 moves with probe, surface, relocate, and dig.", "accent": "amber" },
-        { "label": "Read-only MCP plane", "text": "The stdio MCP server reads only bounded stamped slices (sha256, fresh_as_of) with zero crawl authority.", "accent": "blue" }
+        { "label": "Modular core + plugins", "text": "Compose HTML5 lenses, built-in & subprocess readers, pluggable drivers, and deterministic Graphula gates.", "accent": "cyan" },
+        { "label": "Stops context from breaking", "text": "Parses gzipped, Google News & CMS sitemaps and heals 404 moves with probe, surface, relocate, and dig.", "accent": "amber" },
+        { "label": "Read-only 3-layer MCP", "text": "Zero compile-time network authority, nonce framing, and exposure=structured raw-prose withholding.", "accent": "blue" }
       ],
       "url": "https://github.com/tided-io/tided",
       "copy_fallback": true
     },
-    "sec-visual-map": {
+    "sec-ecosystem": {
       "type": "section",
       "variant": "monograph",
       "level": 2,
-      "anchor": "visual-map",
+      "anchor": "ecosystem-architecture",
       "index": "01B",
-      "eyebrow": "ANIMATED SPACE-OCEAN FLOW MAP · 4 FLOWS",
-      "title": "Visual Discovery Map",
-      "meta": "LIVE SVG · TIDED.IO/MAP",
+      "eyebrow": "REPOS → CORE + PLUGINS → WORKFLOWS",
+      "title": "Open-Source Ecosystem Architecture",
+      "meta": "APACHE-2.0 · MARKFRAME",
       "accent": "coral"
+    },
+    "ecosystem-layers": {
+      "type": "diagram",
+      "variant": "layers",
+      "title": "TIDED OPEN-SOURCE STACK (REPOS · CORE + PLUGINS · PEERS)",
+      "caption": "ZERO COMMERCIAL LOCK-IN · INTERACTIVE VERSION AT TIDED.IO/OPEN-SOURCE",
+      "layers": [
+        {
+          "label": "OPEN SCHEMAS",
+          "sub": "tided-io/tided-spec",
+          "accent": "blue",
+          "items": ["reader.v1", "freshness.v1", "envelope.v1", "tided-toml.v1"],
+          "tag": "6 SCHEMAS"
+        },
+        {
+          "label": "CORE ENGINE",
+          "sub": "tided-io/tided",
+          "accent": "cyan",
+          "items": ["7-pkg core", "reader · mask", "discover", "read-only MCP"],
+          "tag": "CGO_ENABLED=0"
+        },
+        {
+          "label": "ISOLATED PLUGINS",
+          "sub": "tided-io/tided-plugins",
+          "accent": "teal",
+          "items": ["tided-reader-pdf", "tided-driver-<slug>", "tided-search-<slug>"],
+          "tag": "STRIPPED ENV"
+        },
+        {
+          "label": "PEERS & AGENTS",
+          "sub": "Composable Open Tools",
+          "accent": "amber",
+          "items": ["graphula", "graphula-lookup", "Claude · Codex", "Local Qwen"],
+          "tag": "MCP + SKILL"
+        }
+      ]
+    },
+    "workflow-flow": {
+      "type": "diagram",
+      "variant": "schematic",
+      "title": "END-TO-END OPEN-CORE WORKFLOW",
+      "caption": "POLITE DISCOVERY · HOP-0 304 SYNC · PLUGGABLE READERS · BOUNDED READ-ONLY MCP",
+      "nodes": [
+        { "title": "DISCOVER", "sub1": "probe · surface", "sub2": "sitemaps · 404", "accent": "amber", "arrow_label": "GATE" },
+        { "title": "SYNC 304", "sub1": "fetch-worker", "sub2": "63-bit window", "accent": "cyan", "highlight": true, "arrow_label": "PARSE" },
+        { "title": "READERS", "sub1": "csv · json", "sub2": "tided-reader-pdf", "accent": "violet", "arrow_label": "FENCE" },
+        { "title": "READ MCP", "sub1": "sha256 · caps", "sub2": "structured", "accent": "teal" }
+      ],
+      "status": "discovery never mutates disk · MCP has 0 network imports",
+      "status_accent": "teal",
+      "status_pulse": true
     },
     "sec-repos": {
       "type": "section",
       "variant": "monograph",
       "level": 2,
       "anchor": "public-repositories",
-      "index": "01",
-      "eyebrow": "PUBLIC SURFACE",
+      "index": "02",
+      "eyebrow": "GITHUB.COM/TIDED-IO",
       "title": "Public Repositories",
-      "meta": "TIDED-IO · APACHE-2.0",
-      "accent": "cyan"
+      "meta": "5 PUBLIC REPOS",
+      "accent": "blue"
     },
     "repos-table": {
       "type": "table",
       "variant": "booktabs",
-      "copy_fallback": true,
       "caption": "TABLE 1 — PUBLIC REPOSITORIES UNDER GITHUB.COM/TIDED-IO",
+      "copy_fallback": true,
       "columns": [
         { "label": "Repository", "style": "mono" },
         { "label": "Role", "style": "sans" },
-        { "label": "Highlights", "style": "dim" },
+        { "label": "Key Deliverables", "style": "mono" },
         { "label": "License", "align": "right", "style": "status" }
       ],
       "rows": [
-        [
-          "tided-io/tided",
-          "Open-core discovery, keeper & MCP",
-          "discover, gate, sync, mcp, SKILL.md",
-          { "text": "Apache-2.0", "accent": "teal" }
-        ],
-        [
-          "tided-io/tided.io",
-          "Public site & polite crawler notice",
-          "tided.io landing page & /bot policy",
-          { "text": "Public site", "accent": "blue" }
-        ]
+        ["tided-io/tided", "Core keeper, discovery & MCP", "sync, discover, gate, mcp", { "text": "Apache-2.0", "accent": "teal" }],
+        ["tided-io/tided-plugins", "Isolated readers, drivers & search", "tided-reader-pdf, seams", { "text": "Apache-2.0", "accent": "teal" }],
+        ["tided-io/tided-spec", "Canonical JSON wire contracts", "6 schemas, 8 fixtures", { "text": "Apache-2.0", "accent": "teal" }],
+        ["tided-io/tided.io", "Public site & crawler notice", "tided.io, /open-source, /bot", { "text": "Public site", "accent": "blue" }],
+        ["tided-io/.github", "Org profile & public index", "Markframe org README", { "text": "Public org", "accent": "blue" }]
       ]
     },
     "sec-start": {
@@ -219,17 +258,17 @@
       "variant": "monograph",
       "level": 2,
       "anchor": "quick-start",
-      "index": "02",
-      "eyebrow": "STATIC GO BINARY · ZERO RUNTIME DEPS",
+      "index": "03",
+      "eyebrow": "SINGLE STATIC BINARY",
       "title": "Quick Start",
       "meta": "CGO_ENABLED=0",
-      "accent": "blue"
+      "accent": "teal"
     },
     "quickstart-terminal": {
       "type": "code",
       "variant": "terminal",
-      "title": "sh · build TIDED, crack a thin JS portal, and recover a 404 move",
-      "status": "EXIT 0 · CGO_ENABLED=0",
+      "title": "sh · build TIDED, discover live sources, self-heal 404 & serve MCP",
+      "status": "EXIT 0 · VERIFIED",
       "status_accent": "teal",
       "caption": "SESSION 1 — VERIFIED LIVE ON GOVINFO & HOUSE OLRC · EXPAND BELOW TO COPY COMMANDS",
       "copy_fallback": true,
@@ -239,8 +278,8 @@
         { "kind": "cmd", "text": "./tided discover -mode surface -emit-toml https://www.govinfo.gov/app/collection/USCODE" },
         { "kind": "out", "marker": "✓", "accent": "teal", "text": "thin_spa_shell -> https://www.govinfo.gov/rss/uscode.xml (shape = \"feed\", 304)" },
         { "kind": "cmd", "text": "./tided discover -mode relocate https://uscode.house.gov/download/download.shtml" },
-        { "kind": "out", "marker": "✓", "accent": "amber", "text": "404 recovered -> https://uscode.house.gov/download.html (#1 score 79, 0 mutated)" },
-        { "kind": "cmd", "text": "./tided sync -once && ./tided mcp", "note": "read-only stdio MCP" }
+        { "kind": "out", "marker": "✓", "accent": "amber", "text": "404 recovered -> https://uscode.house.gov/download.html (#1 score 79)" },
+        { "kind": "cmd", "text": "./tided sync -once && ./tided mcp", "note": "304 sync + read-only MCP" }
       ]
     },
     "open-posture": {
@@ -248,11 +287,9 @@
       "variant": "monograph",
       "kind": "note",
       "title": "Polite by default, verifiable end-to-end",
-      "lines": "TIDED honors robots.txt, identifies itself with a documented User-Agent pointing to tided.io/bot, uses hop-0 conditional GETs to minimize origin load, and enforces local safety budgets without accounts or telemetry.",
-      "cta": "BOT NOTICE ↗",
+      "lines": "TIDED honors robots.txt, enforces per-origin pacing and Crawl-delay budgets, relies on hop-0 conditional 304 GETs, and identifies itself transparently at tided.io/bot.",
+      "cta": "TIDED.IO/BOT ↗",
       "url": "https://tided.io/bot"
     }
-  },
-  "attribution": "footer",
-  "divider": true
+  }
 }
