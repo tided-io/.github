@@ -51,7 +51,7 @@
     "url": "https://tided.io/open-source/#visual-map",
     "title": "Fresh context on your machine. Modular open core underneath.",
     "lead": "Single static Go binary paired with crash-isolated plugins and Draft 2020-12 wire schemas.",
-    "lead_emphasis": "Zero cloud accounts, zero capability gates, and compile-time read-only MCP.",
+    "lead_emphasis": "Zero cloud accounts, zero capability gates, and read-only MCP by default.",
     "pillars": [
       {
         "label": "01  CORE ENGINE",
@@ -156,7 +156,7 @@
         { "label": "Fresh bounded context", "text": "Keep one declarative tided.toml fresh across Claude Code, Codex, Antigravity, and local open-weight models.", "accent": "teal" },
         { "label": "Modular core + plugins", "text": "Compose HTML5 lenses, built-in & subprocess readers, pluggable drivers, and deterministic Graphula gates.", "accent": "cyan" },
         { "label": "Stops context from breaking", "text": "Parses gzipped, Google News & CMS sitemaps and heals 404 moves with probe, surface, relocate, and dig.", "accent": "amber" },
-        { "label": "Read-only 3-layer MCP", "text": "Zero compile-time network authority, nonce framing, and exposure=structured raw-prose withholding.", "accent": "blue" }
+        { "label": "Read-only 3-layer MCP", "text": "No network path unless you add -fetch, nonce framing, and exposure=structured raw-prose withholding.", "accent": "blue" }
       ],
       "url": "https://github.com/tided-io/tided",
       "copy_fallback": true
@@ -219,7 +219,7 @@
         { "title": "READERS", "sub1": "csv · json", "sub2": "tided-reader-pdf", "accent": "violet", "arrow_label": "FENCE" },
         { "title": "READ MCP", "sub1": "sha256 · caps", "sub2": "structured", "accent": "teal" }
       ],
-      "status": "discovery never mutates disk · MCP has 0 network imports",
+      "status": "discovery never mutates disk · MCP read-only by default",
       "status_accent": "teal",
       "status_pulse": true
     },

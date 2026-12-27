@@ -51,7 +51,7 @@ Model weights go stale and raw web scrapes blow up context windows. TIDED replac
 - **Fresh bounded context** — Keep one declarative tided.toml fresh across Claude Code, Codex, Antigravity, and local open-weight models.
 - **Modular core + plugins** — Compose HTML5 lenses, built-in & subprocess readers, pluggable drivers, and deterministic Graphula gates.
 - **Stops context from breaking** — Parses gzipped, Google News & CMS sitemaps and heals 404 moves with probe, surface, relocate, and dig.
-- **Read-only 3-layer MCP** — Zero compile-time network authority, nonce framing, and exposure=structured raw-prose withholding.
+- **Read-only 3-layer MCP** — No network path unless you add -fetch, nonce framing, and exposure=structured raw-prose withholding.
 
 </details>
 <!-- markframe:block:overview-prose:end -->
@@ -109,7 +109,7 @@ Model weights go stale and raw web scrapes blow up context windows. TIDED replac
 </details>
 <!-- markframe:block:repos-table:end -->
 
-- **[tided-io/tided](https://github.com/tided-io/tided)** — Open-core keeper, polite discovery & CMS sitemaps, 63-bit freshness engine, file-agnostic `Reader` interface, and compile-time read-only stdio MCP server (`Apache-2.0`).
+- **[tided-io/tided](https://github.com/tided-io/tided)** — Open-core keeper, polite discovery & CMS sitemaps, 63-bit freshness engine, file-agnostic `Reader` interface, and a stdio MCP server that is read-only by default (`Apache-2.0`).
 - **[tided-io/tided-plugins](https://github.com/tided-io/tided-plugins)** — Crash-isolated subprocess plugins (`tided-reader-pdf`, external `tided-driver-<slug>`, and BYOK `tided-search-<slug>`) (`Apache-2.0`).
 - **[tided-io/tided-browser](https://github.com/tided-io/tided-browser)** — Browser fetch driver built for agent reads: `tided-driver-browser` reads one page with a real engine, returns its text and structure with the site's HTTP status, and holds the engine to public addresses. Checked on macOS with Chrome so far (`Apache-2.0`).
 - **[tided-io/tided-spec](https://github.com/tided-io/tided-spec)** — Canonical Draft 2020-12 JSON Schemas and golden fixtures governing Core, Plugins, and Graphula policy rows (`Apache-2.0`).

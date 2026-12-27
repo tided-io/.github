@@ -21,7 +21,7 @@
 
     <text x="28" y="66" fill="#1b1523" font-family="Georgia, 'Times New Roman', serif" font-size="20.5" font-weight="700">Fresh context on your machine. Modular open core underneath.</text>
     <text x="28" y="92" fill="#514b59" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Single static Go binary paired with crash-isolated plugins and Draft 2020-12 wire schemas.</text>
-    <text x="28" y="110" fill="#1b1523" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500">Zero cloud accounts, zero capability gates, and compile-time read-only MCP.</text>
+    <text x="28" y="110" fill="#1b1523" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500">Zero cloud accounts, zero capability gates, and read-only MCP by default.</text>
 
     <g transform="translate(28, 128)">
       <rect width="192" height="94" rx="10" fill="#f0f1f4" stroke="#e3e4e8"/>
