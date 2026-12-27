@@ -24,7 +24,7 @@
     "alt": "TIDED — Keep agent context fresh. Stop it from breaking.",
     "chips": [
       { "label": "Apache-2.0", "accent": "teal" },
-      { "label": "5 Public Repos", "accent": "cyan" },
+      { "label": "6 Public Repos", "accent": "cyan" },
       { "label": "Read-Only MCP", "accent": "blue" }
     ],
     "schematic": {
@@ -231,7 +231,7 @@
       "index": "02",
       "eyebrow": "GITHUB.COM/TIDED-IO",
       "title": "Public Repositories",
-      "meta": "5 PUBLIC REPOS",
+      "meta": "6 PUBLIC REPOS",
       "accent": "blue"
     },
     "repos-table": {
@@ -249,6 +249,7 @@
         ["tided-io/tided", "Core keeper, discovery & MCP", "sync, discover, gate, mcp", { "text": "Apache-2.0", "accent": "teal" }],
         ["tided-io/tided-plugins", "Isolated readers, drivers & search", "tided-reader-pdf, seams", { "text": "Apache-2.0", "accent": "teal" }],
         ["tided-io/tided-spec", "Canonical JSON wire contracts", "6 schemas, 8 fixtures", { "text": "Apache-2.0", "accent": "teal" }],
+        ["tided-io/homebrew-tided", "Homebrew tap for the keeper", "Formula/tided.rb", { "text": "Apache-2.0", "accent": "teal" }],
         ["tided-io/tided.io", "Public site & crawler notice", "tided.io, /open-source, /bot", { "text": "Public site", "accent": "blue" }],
         ["tided-io/.github", "Org profile & public index", "Markframe org README", { "text": "Public org", "accent": "blue" }]
       ]
