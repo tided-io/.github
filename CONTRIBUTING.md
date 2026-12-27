@@ -23,8 +23,10 @@ A fix to a typo, a broken link or a step in a guide that did not work needs no i
 
 ## The rules every repository shares
 
-1. **A local gate.** No repository carries a hosted workflow. Run the repository's gate before you
-   open or update a pull request: `sh hack/ci.sh` where there is one, `sh hack/check.sh` otherwise.
+1. **A local gate.** No repository carries a hosted workflow. Where a repository has a gate script,
+   run `sh hack/ci.sh` before you open or update a pull request. The site, the Homebrew tap and
+   this repository have none. For those, say in the pull request how you checked the change: the
+   page opened in a browser, or the formula installed from your branch.
 2. **Conventional Commits.** `feat`, `fix`, `docs`, `test`, `refactor`, `perf`, `build`, `ci` or
    `chore`; the scope is the package or directory changed; an imperative lowercase subject of at
    most 72 characters; one change to a commit.
