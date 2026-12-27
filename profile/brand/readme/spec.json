@@ -29,7 +29,7 @@
     ],
     "schematic": {
       "title": "SPEC · CORE · PLUGINS",
-      "left": { "title": "SPEC", "sub": "6 schemas" },
+      "left": { "title": "SPEC", "sub": "9 schemas" },
       "center": { "title": "CORE", "sub1": "fetch · heal", "sub2": "304 · sha256" },
       "right": { "title": "PLUGINS", "sub": "pdf · cdp" },
       "status": "robots: verified  ·  budget: enforced",
@@ -84,7 +84,7 @@
         "label": "04  OPEN SPEC",
         "accent": "blue",
         "lines": [
-          "6 JSON Schemas & golden",
+          "9 JSON Schemas & golden",
           "fixtures powering core,",
           "plugins & Graphula gates."
         ]
@@ -123,10 +123,10 @@
       "url": "https://github.com/tided-io/tided-spec",
       "accent": "blue",
       "lines": [
-        "Draft 2020-12 JSON Schemas & 8 golden fixtures",
+        "Draft 2020-12 JSON Schemas & 14 golden fixtures",
         "for reader, freshness, envelope, and tided.toml."
       ],
-      "footer": "CONTRACTS  ·  6 schemas · zero-dep validator"
+      "footer": "CONTRACTS  ·  9 schemas · zero-dep validator"
     },
     {
       "slug": "site",
@@ -183,13 +183,13 @@
           "sub": "tided-io/tided-spec",
           "accent": "blue",
           "items": ["reader.v1", "freshness.v1", "envelope.v1", "tided-toml.v1"],
-          "tag": "6 SCHEMAS"
+          "tag": "9 SCHEMAS"
         },
         {
           "label": "CORE ENGINE",
           "sub": "tided-io/tided",
           "accent": "cyan",
-          "items": ["7-pkg core", "reader · mask", "discover", "read-only MCP"],
+          "items": ["keeper daemon", "reader · mask", "discover", "read-only MCP"],
           "tag": "CGO_ENABLED=0"
         },
         {
@@ -249,7 +249,7 @@
         ["tided-io/tided", "Core keeper, discovery & MCP", "sync, discover, gate, mcp", { "text": "Apache-2.0", "accent": "teal" }],
         ["tided-io/tided-plugins", "Isolated readers, drivers & search", "tided-reader-pdf, seams", { "text": "Apache-2.0", "accent": "teal" }],
         ["tided-io/tided-browser", "Browser fetch driver for agent reads", "tided-driver-browser", { "text": "Apache-2.0", "accent": "teal" }],
-        ["tided-io/tided-spec", "Canonical JSON wire contracts", "6 schemas, 8 fixtures", { "text": "Apache-2.0", "accent": "teal" }],
+        ["tided-io/tided-spec", "Canonical JSON wire contracts", "9 schemas, 14 fixtures", { "text": "Apache-2.0", "accent": "teal" }],
         ["tided-io/homebrew-tided", "Homebrew tap for the keeper", "Formula/tided.rb", { "text": "Apache-2.0", "accent": "teal" }],
         ["tided-io/tided.io", "Public site & crawler notice", "tided.io, /open-source, /bot", { "text": "Public site", "accent": "blue" }],
         ["tided-io/.github", "Org profile & public index", "Markframe org README", { "text": "Public org", "accent": "blue" }]

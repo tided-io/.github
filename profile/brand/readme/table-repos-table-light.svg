@@ -28,7 +28,7 @@
     <line x1="0" y1="162.5" x2="820" y2="162.5" stroke="#e3e4e8" stroke-opacity="0.55" stroke-width="1"/>
     <text x="0.0" y="188" text-anchor="start" fill="#1b1523" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">tided-io/tided-spec</text>
     <text x="213.0" y="188" text-anchor="start" fill="#1b1523" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Canonical JSON wire contracts</text>
-    <text x="471.0" y="188" text-anchor="start" fill="#1b1523" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">6 schemas, 8 fixtures</text>
+    <text x="471.0" y="188" text-anchor="start" fill="#1b1523" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">9 schemas, 14 fixtures</text>
     <circle cx="738.7" cy="184.5" r="3" fill="#2a6334"/>
     <text x="820.0" y="188" text-anchor="end" fill="#2a6334" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">Apache-2.0</text>
     <line x1="0" y1="204.5" x2="820" y2="204.5" stroke="#e3e4e8" stroke-opacity="0.55" stroke-width="1"/>

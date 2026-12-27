@@ -99,7 +99,7 @@ Model weights go stale and raw web scrapes blow up context windows. TIDED replac
 | `tided-io/tided` | Core keeper, discovery & MCP | `sync, discover, gate, mcp` | Apache-2.0 |
 | `tided-io/tided-plugins` | Isolated readers, drivers & search | `tided-reader-pdf, seams` | Apache-2.0 |
 | `tided-io/tided-browser` | Browser fetch driver for agent reads | `tided-driver-browser` | Apache-2.0 |
-| `tided-io/tided-spec` | Canonical JSON wire contracts | `6 schemas, 8 fixtures` | Apache-2.0 |
+| `tided-io/tided-spec` | Canonical JSON wire contracts | `9 schemas, 14 fixtures` | Apache-2.0 |
 | `tided-io/homebrew-tided` | Homebrew tap for the keeper | `Formula/tided.rb` | Apache-2.0 |
 | `tided-io/tided.io` | Public site & crawler notice | `tided.io, /open-source, /bot` | Public site |
 | `tided-io/.github` | Org profile & public index | `Markframe org README` | Public org |
