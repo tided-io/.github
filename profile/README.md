@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/tided-io/tided"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/nav-tided.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/nav-tided-light.svg"/><img src="./brand/readme/nav-tided.svg" alt="tided"/></picture></a>&nbsp;
+  <a href="https://github.com/tided-io/tided"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/nav-tided-io-tided.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/nav-tided-io-tided-light.svg"/><img src="./brand/readme/nav-tided-io-tided.svg" alt="tided-io/tided"/></picture></a>&nbsp;
   <a href="https://github.com/tided-io/tided-plugins"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/nav-tided-plugins.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/nav-tided-plugins-light.svg"/><img src="./brand/readme/nav-tided-plugins.svg" alt="tided-plugins"/></picture></a>&nbsp;
   <a href="https://github.com/tided-io/tided-spec"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/nav-tided-spec.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/nav-tided-spec-light.svg"/><img src="./brand/readme/nav-tided-spec.svg" alt="tided-spec"/></picture></a>&nbsp;
   <a href="#ecosystem-architecture"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/nav-ecosystem.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/nav-ecosystem-light.svg"/><img src="./brand/readme/nav-ecosystem.svg" alt="Ecosystem"/></picture></a>&nbsp;

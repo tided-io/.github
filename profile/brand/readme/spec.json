@@ -38,7 +38,7 @@
     }
   },
   "nav": [
-    { "label": "tided", "url": "https://github.com/tided-io/tided", "accent": "cyan" },
+    { "label": "tided-io/tided", "url": "https://github.com/tided-io/tided", "accent": "cyan" },
     { "label": "tided-plugins", "url": "https://github.com/tided-io/tided-plugins", "accent": "teal" },
     { "label": "tided-spec", "url": "https://github.com/tided-io/tided-spec", "accent": "blue" },
     { "label": "Ecosystem", "url": "#ecosystem-architecture", "accent": "coral" },
