@@ -98,6 +98,7 @@ Model weights go stale and raw web scrapes blow up context windows. TIDED replac
 | :--- | :--- | :--- | ---: |
 | `tided-io/tided` | Core keeper, discovery & MCP | `sync, discover, gate, mcp` | Apache-2.0 |
 | `tided-io/tided-plugins` | Isolated readers, drivers & search | `tided-reader-pdf, seams` | Apache-2.0 |
+| `tided-io/tided-browser` | Browser fetch driver for agent reads | `tided-driver-browser` | Apache-2.0 |
 | `tided-io/tided-spec` | Canonical JSON wire contracts | `6 schemas, 8 fixtures` | Apache-2.0 |
 | `tided-io/homebrew-tided` | Homebrew tap for the keeper | `Formula/tided.rb` | Apache-2.0 |
 | `tided-io/tided.io` | Public site & crawler notice | `tided.io, /open-source, /bot` | Public site |
@@ -110,6 +111,7 @@ Model weights go stale and raw web scrapes blow up context windows. TIDED replac
 
 - **[tided-io/tided](https://github.com/tided-io/tided)** — Open-core keeper, polite discovery & CMS sitemaps, 63-bit freshness engine, file-agnostic `Reader` interface, and compile-time read-only stdio MCP server (`Apache-2.0`).
 - **[tided-io/tided-plugins](https://github.com/tided-io/tided-plugins)** — Crash-isolated subprocess plugins (`tided-reader-pdf`, external `tided-driver-<slug>`, and BYOK `tided-search-<slug>`) (`Apache-2.0`).
+- **[tided-io/tided-browser](https://github.com/tided-io/tided-browser)** — Browser fetch driver built for agent reads: `tided-driver-browser` reads one page with a real engine, returns its text and structure with the site's HTTP status, and holds the engine to public addresses. Checked on macOS with Chrome so far (`Apache-2.0`).
 - **[tided-io/tided-spec](https://github.com/tided-io/tided-spec)** — Canonical Draft 2020-12 JSON Schemas and golden fixtures governing Core, Plugins, and Graphula policy rows (`Apache-2.0`).
 - **[tided-io/homebrew-tided](https://github.com/tided-io/homebrew-tided)** — Homebrew tap for the keeper: `brew install tided-io/tided/tided` builds the static binary from the release tag (`Apache-2.0`).
 - **[tided-io/tided.io](https://github.com/tided-io/tided.io)** — Public showcase at [tided.io](https://tided.io), interactive Open Source architecture at [tided.io/open-source](https://tided.io/open-source/), and crawler notice at [tided.io/bot](https://tided.io/bot).

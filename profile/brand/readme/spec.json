@@ -24,7 +24,7 @@
     "alt": "TIDED — Keep agent context fresh. Stop it from breaking.",
     "chips": [
       { "label": "Apache-2.0", "accent": "teal" },
-      { "label": "6 Public Repos", "accent": "cyan" },
+      { "label": "7 Public Repos", "accent": "cyan" },
       { "label": "Read-Only MCP", "accent": "blue" }
     ],
     "schematic": {
@@ -231,7 +231,7 @@
       "index": "02",
       "eyebrow": "GITHUB.COM/TIDED-IO",
       "title": "Public Repositories",
-      "meta": "6 PUBLIC REPOS",
+      "meta": "7 PUBLIC REPOS",
       "accent": "blue"
     },
     "repos-table": {
@@ -248,6 +248,7 @@
       "rows": [
         ["tided-io/tided", "Core keeper, discovery & MCP", "sync, discover, gate, mcp", { "text": "Apache-2.0", "accent": "teal" }],
         ["tided-io/tided-plugins", "Isolated readers, drivers & search", "tided-reader-pdf, seams", { "text": "Apache-2.0", "accent": "teal" }],
+        ["tided-io/tided-browser", "Browser fetch driver for agent reads", "tided-driver-browser", { "text": "Apache-2.0", "accent": "teal" }],
         ["tided-io/tided-spec", "Canonical JSON wire contracts", "6 schemas, 8 fixtures", { "text": "Apache-2.0", "accent": "teal" }],
         ["tided-io/homebrew-tided", "Homebrew tap for the keeper", "Formula/tided.rb", { "text": "Apache-2.0", "accent": "teal" }],
         ["tided-io/tided.io", "Public site & crawler notice", "tided.io, /open-source, /bot", { "text": "Public site", "accent": "blue" }],
